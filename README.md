@@ -1,2 +1,2 @@
-# REDADES-NEURONALES
+# REDES-NEURONALES
 Reconocimiento de voz
